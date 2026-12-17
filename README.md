@@ -15,7 +15,7 @@ VidPlate renders templates you design yourself: VidMotion for video, VidCanvas f
 
 ## Prerequisites
 
-- Python 3.9 or newer.
+- Python 3.10 or newer.
 - A VidPlate API account. The [Sandbox](https://vidplate.app/developers/docs/sandbox) is free for 30 days with no card: 1 video and 1 static template, 50 watermarked renders and 10 video minutes in total.
 - A **Browser Node** online: a Windows or Mac computer with a graphics card, signed in at `https://vidplate.app/render-node` in Chrome or Edge with a node login from the console (Browser Nodes, Add a node), tab left open. Renders run there; until one is online a render waits as `waiting_for_node`. See [Set up a Browser Node](https://vidplate.app/developers/docs/browser-nodes).
 - A **test key** (`vpk_test_...`). Keys are secret: the API refuses browser requests, so call it from a server or script.
