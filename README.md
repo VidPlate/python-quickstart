@@ -86,6 +86,7 @@ A typed Python client (`vidplate`, zero dependencies) lives in the VidPlate SDK 
 - Python guide: https://vidplate.app/developers/docs/generate-video-python
 - API reference: https://vidplate.app/developers/docs/reference
 - OpenAPI: https://api.vidplate.app/v1/openapi.json
+- Try it in Postman: https://www.postman.com/vidplate/vidplate (fork the VidPlate API collection and environment, then set `api_key` to your test key)
 - Webhooks: https://vidplate.app/developers/docs/webhooks
 
 MIT licence. See `LICENSE`.
